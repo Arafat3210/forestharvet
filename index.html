@@ -1,11 +1,13 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/fontawesome.min.css"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/brands.min.css">
+<style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><style>.mock .foot>div:nth-child(2){width:250px}.mock .foot>div:nth-child(3){left:600px;width:374px}@media(min-width:901px){.foot{grid-template-columns:1.3fr 1fr 1.6fr}}</style>
+</head><body>
 <!doctype html>
 <html lang="en">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+
+
 <style>body{margin:0}</style>
 <link rel="icon" href="images/image-01.svg">
-<title>Forest Harvest Mushroom (Copy) (Copy)</title>
+<title>Forest Harvest Mushroom</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="claude:search" content="Animated website for Forest Harvest Mushroom in Bangladesh. See how grow kits work and browse mushroom recipes. Green and cream design with organic curves.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Inter:wght@400;500;600;700&display=swap">
@@ -125,7 +127,7 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--crea
 <header id="top"><div class="wrap nav">
 <a class="logo" href="#top"><img src="images/image-01.svg" alt="">FOREST HARVEST<br>MUSHROOM</a>
 <nav id="nv"><button type="button" class="nvx" aria-label="Close menu">✕</button><a href="#top">Home</a><a href="#recipes">Recipes</a><a href="#story">About Us</a><a href="#contact">Contact</a></nav>
-<div class="icons"><button class="ic only" id="find" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg></button><button class="ic" id="menu" aria-label="Menu">☰</button></div>
+<div class="icons"><a class="ic" href="https://wa.me/8801843391801" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" style="display:inline-grid;place-items:center;color:#25D366;font-size:26px;text-decoration:none"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a><button class="ic only" id="find" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg></button><button class="ic" id="menu" aria-label="Menu">☰</button></div>
 </div></header>
 <section class="hero">
 <svg class="only shape" viewBox="0 0 1024 390" aria-hidden="true"><path fill="#f8f2e1" d="M0 0H760C735 40 650 55 550 58C470 62 405 90 410 150C415 230 460 250 458 330C458 352 466 368 480 390H0Z"/><path fill="#f8f2e1" d="M450 390V370C530 396 640 392 725 374S910 348 1024 362V390Z"/></svg>
@@ -310,7 +312,7 @@ Mushroom Black Coffee|মাশরুম ব্ল্যাক কফি|4|2|5|E
 Oyster Mushroom Milk Tea|অয়েস্টার মাশরুমের দুধ চা|4|2|7|E|2|খাবার উপযোগী মাশরুম গুঁড়া ½ চা চামচ;পানি ১ কাপ;দুধ ১ কাপ;চা পাতা ২ চা চামচ;চিনি ২ চা চামচ|পানিতে গুঁড়া ফুটান;চা পাতা দিন;দুধ ও চিনি দিয়ে ফুটিয়ে ছেঁকে নিন`.split('\n').map(x=>x.split('|'));
 const $=s=>document.querySelector(s),old=[...document.querySelectorAll('#track img')].map(i=>i.src);
 [[26,0],[0,1],[5,2],[15,3]].forEach(([i,j])=>PHOTO[R[i][0]]||=old[j]);
-const pic=r=>PHOTO[r[0]]?`<img class="im" src="${PHOTO[r[0]]}" alt="${r[0]}">`:art(r);
+const pic=r=>PHOTO[r[0]]?`<img class="im" loading="lazy" src="${PHOTO[r[0]]}" alt="${r[0]}">`:art(r);
 const ICON=['🍤','🧆','🥟','🥔','🔺','🍲','🥣','🌼','🥘','🫘','🍔','🍕','🥪','🌯','🍜','🍚','🍗','🍛','🍙','🫕','🫖','☕','🍋','🥐','🧁','🥖','🧄','🥣','🥗','🍳'];
 function art(r){const i=R.indexOf(r);return `<div class="im" role="img" aria-label="${r[0]}" style="background:radial-gradient(circle,#fffaf0 0 30%,#D8C2A5 31% 36%,hsl(${i*47%360} 35% 62%) 37%);font-size:3.6rem">${ICON[i]}</div>`}
 const lv=r=>r[5]=='E'?'সহজ':'মাঝারি',desc=r=>`ঘরোয়া ${r[1]}। প্রধান উপকরণ: ${r[7].split(';').slice(0,2).join(', ')}।`;
@@ -331,16 +333,15 @@ draw();
 <footer id="contact"><div class="wrap foot">
 <div><div class="logo"><img src="images/image-35.svg" alt="">FOREST HARVEST<br>MUSHROOM</div><div class="soc" aria-hidden="true"><span><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20z"/></svg></span><span><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M14 8V6.5c0-.8.4-1.2 1.2-1.2H17V2h-2.6C12 2 11 3.4 11 5.6V8H8.5v3.5H11V22h3V11.5h2.6l.4-3.5H14z"/></svg></span></div></div>
 <div><h3>Quick Links</h3><a href="#top">Home</a><a href="#recipes">Recipes</a><a href="#story">About Us</a><a href="#contact">Contact</a></div>
-<div><h3>Contact Us</h3><p>☎ +880 123 456 789<br>✉ hello@forestharvest.com<br>⌖ Chittagong, Bangladesh</p></div>
 <div><h3>Join Our Newsletter</h3><p>Get recipes, growing tips and more!</p><form id="news"><input id="email" type="email" required placeholder="Your Email Address" aria-label="Email"><button>Subscribe</button></form><p id="msg" role="status"></p></div></div>
 <div class="wrap copyr">© 2026 Forest Harvest Mushroom. All rights reserved. <b>Grow • Cook • hello</b></div></footer>
 
 <script>
 const $=s=>document.querySelector(s);
 const S=[['images/image-36.jpg','Fresh Mushroom Harvest','Picked when the caps are fresh and firm.'],['images/image-37.jpg','Quality Selection','Each cluster is checked before packing.'],['images/image-38.jpg','Hygienic Packaging','Packed cleanly to protect freshness.'],['images/image-39.jpg','Delivered Fresh to Your Kitchen','Ready to cook and enjoy.']];
-$('#steps').innerHTML=S.map((s,i)=>`<div class="step"><figure><img src="${s[0]}" alt=""><b>${i+1}</b></figure><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+$('#steps').innerHTML=S.map((s,i)=>`<div class="step"><figure><img loading="lazy" src="${s[0]}" alt=""><b>${i+1}</b></figure><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
 const R=[['images/image-40.jpg','Garlic Butter Oyster Mushrooms','15 min · Easy'],['images/image-41.jpg','Crispy Mushroom Fry','20 min · Easy'],['images/image-42.jpg','Spicy Mushroom Bhuna','25 min · Medium'],['images/image-43.jpg','Mushroom Fried Rice','20 min · Easy']];
-$('#track').innerHTML=R.map(r=>`<article class="rc"><figure><img src="${r[0]}" alt="${r[1]}"></figure><div><h3>${r[1]}</h3><small>◷ ${r[2]}</small></div></article>`).join('');
+$('#track').innerHTML=R.map(r=>`<article class="rc"><figure><img loading="lazy" src="${r[0]}" alt="${r[1]}"></figure><div><h3>${r[1]}</h3><small>◷ ${r[2]}</small></div></article>`).join('');
 const fit=()=>{const w=document.documentElement.clientWidth,m=w>=700;document.documentElement.classList.toggle('mock',m);document.body.style.zoom=m?w/1024:1};fit();addEventListener('resize',fit);
 $('#find').onclick=()=>$('#recipes').scrollIntoView();
 const t=$('#track');function move(d){if(document.documentElement.classList.contains('mock')){d>0?t.append(t.firstElementChild):t.prepend(t.lastElementChild);t.animate([{transform:`translateX(${d*40}px)`,opacity:.5},{transform:'none',opacity:1}],400);return}const end=t.scrollWidth-t.clientWidth-5;if(d>0&&t.scrollLeft>=end)t.scrollTo({left:0,behavior:'smooth'});else t.scrollBy({left:d*(t.firstElementChild.offsetWidth+14),behavior:'smooth'})}
@@ -354,26 +355,8 @@ for(let i=0;i<14;i++){const s=document.createElement('i');s.className='spore';s.
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('wait');io.unobserve(e.target)}}));
 document.querySelectorAll('.rv').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('wait');io.observe(el)}});
 </script>
-<dialog id="rd"><div id="rbody"></div><button class="btn" id="rclose">Close</button></dialog>
 <script>
-(()=>{const q=s=>document.querySelector(s),M='250 g oyster mushrooms, torn';
-const L=[
-['Garlic Butter Oyster Mushrooms','15 min · Easy',[M,'2 tbsp butter','5 garlic cloves, chopped','Salt, black pepper, coriander leaves'],['Wipe the mushrooms clean and squeeze out extra water.','Melt the butter and cook the garlic on low heat for 1 minute.','Add the mushrooms and cook on high heat for 7–8 minutes until golden.','Season, add coriander and serve hot.']],
-['Crispy Mushroom Fry','20 min · Easy',[M,'4 tbsp gram flour, 2 tbsp rice flour','½ tsp each chilli, turmeric and cumin powder','Salt, water, oil for frying'],['Make a thick batter with the flours, spices, salt and a little water.','Coat the mushrooms lightly.','Fry in hot oil in small batches for 4–5 minutes until crisp.','Drain and serve with sauce.']],
-['Spicy Mushroom Bhuna','25 min · Medium',[M,'2 onions, sliced','1 tbsp ginger-garlic paste','1 tsp chilli, ½ tsp turmeric, 1 tsp cumin powder','3 tbsp mustard oil, salt, green chillies'],['Heat the oil and fry the onions until brown.','Add the paste and spices with a splash of water and cook for 3 minutes.','Add the mushrooms and salt, and cook until their water dries.','Stir on medium heat until the oil separates, then add green chillies.']],
-['Mushroom Fried Rice','20 min · Easy',[M,'3 cups cooked, cooled rice','1 egg, ½ cup carrot and beans','1 tbsp soy sauce, 2 tbsp oil, salt'],['Scramble the egg in a little oil and set aside.','Cook the vegetables and mushrooms on high heat for 6 minutes.','Add the rice, soy sauce and salt and toss for 3 minutes.','Mix the egg back in.']],
-['Mushroom Soup','25 min · Easy',[M,'1 onion, 3 garlic cloves','1 tbsp butter, 1 tbsp flour','2 cups water or stock, 1 cup milk','Salt, black pepper'],['Cook the onion, garlic and mushrooms in butter for 7 minutes.','Stir in the flour for 1 minute.','Add water and simmer for 10 minutes.','Add milk, season and warm without boiling hard.']],
-['Mushroom Omelette','10 min · Easy',['80 g oyster mushrooms, chopped','2 eggs','1 small onion, 1 green chilli','Salt, 1 tbsp oil'],['Fry the mushrooms for 4 minutes until their water dries.','Beat the eggs with onion, chilli and salt.','Pour over the mushrooms and cook both sides until set.']],
-['Mushroom Pakora','25 min · Easy',[M,'½ cup gram flour','1 onion, 2 green chillies, coriander leaves','½ tsp cumin, salt, oil for frying'],['Mix everything except the oil, adding only a little water.','Drop small spoonfuls into hot oil.','Fry on medium heat for 5–6 minutes until brown and cooked through.']],
-['Mushroom Chicken Curry','45 min · Medium',[M,'500 g chicken','2 onions, 1 tbsp ginger-garlic paste','Curry spices, salt, 3 tbsp oil'],['Fry the onions, then cook the paste and spices.','Add the chicken and salt and cook for 15 minutes.','Add the mushrooms and 1 cup water.','Cover and simmer for 20 minutes until the chicken is fully cooked.']]];
-const d=q('#rd'),b=q('#rbody'),show=()=>{if(!d.open)d.showModal();d.scrollTop=0};
-function one(i){const r=L[i];b.innerHTML=`<h2>${r[0]}</h2><p>◷ ${r[1]} · Serves 2–3</p><h3>Ingredients</h3><ul>${r[2].map(x=>`<li>${x}</li>`).join('')}</ul><h3>Method</h3><ol>${r[3].map(x=>`<li>${x}</li>`).join('')}</ol>`;show()}
-function all(){b.innerHTML='<h2>All recipes</h2>'+L.map((r,i)=>`<button class="row rl" data-i="${i}"><span>${r[0]}</span><small>${r[1]}</small></button>`).join('');show()}
-b.onclick=e=>{const x=e.target.closest('.rl');if(x)one(+x.dataset.i)};
-q('#rclose').onclick=()=>d.close();
-document.querySelectorAll('.rc').forEach(c=>{const i=L.findIndex(r=>r[0]===c.querySelector('h3').textContent);c.tabIndex=0;c.setAttribute('role','button');c.style.cursor='pointer';c.onclick=()=>one(i);c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();one(i)}}});
-const e=q('#recipes a.btn');e.onclick=v=>{v.preventDefault();all()};
-})();
+document.querySelectorAll('.rc').forEach(c=>{c.tabIndex=0;c.setAttribute('role','button');c.style.cursor='pointer';c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();c.click()}}});
 </script>
 
 </body></html>
